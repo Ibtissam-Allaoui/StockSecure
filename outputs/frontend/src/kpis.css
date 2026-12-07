@@ -1,0 +1,7 @@
+.kpi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:-8px 0 26px}
+.kpi{padding:18px 21px;display:grid;gap:7px}
+.kpi span{font-size:12px;color:#667a7e;font-weight:600}
+.kpi strong{font:700 29px Manrope;color:#19313c}
+.kpi small{font-size:11px;color:#8b999b}
+.kpi-alert strong{color:#b36a26}
+@media(max-width:720px){.kpi-grid{grid-template-columns:1fr;gap:10px}.kpi{padding:14px 17px}}

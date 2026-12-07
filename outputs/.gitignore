@@ -1,0 +1,7 @@
+.env
+target/
+node_modules/
+dist/
+*.log
+nginx/certs/*
+!nginx/certs/.gitkeep
